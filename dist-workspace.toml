@@ -16,7 +16,7 @@ installers = ["shell", "powershell", "homebrew"]
 # Features to pass to cargo build
 features = ["app"]
 # A GitHub repo to push Homebrew formulas to
-tap = "000Volk000/homebrew-v_name_generator"
+tap = "Vukio-dev/homebrew-v_name_generator"
 # Target platforms to build apps for (Rust target-triple syntax)
 targets = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "x86_64-unknown-linux-musl", "x86_64-pc-windows-msvc"]
 # Path that installers should place binaries in

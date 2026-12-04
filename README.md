@@ -27,7 +27,7 @@ You can install V_name_generator using pre-built binaries or compile it from sou
 Run the following in your terminal to download and install the latest release
 
 ```bash
-curl --proto '=https' --tlsv1.2 -LsSf https://github.com/000Volk000/v_name_generator/releases/latest/download/v_name_generator-installer.sh | sh
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/Vukio-dev/v_name_generator/releases/latest/download/v_name_generator-installer.sh | sh
 ```
 
 #### Windows
@@ -35,7 +35,7 @@ curl --proto '=https' --tlsv1.2 -LsSf https://github.com/000Volk000/v_name_gener
 Run this in PowerShell
 
 ```PowerShell
-irm https://github.com/000Volk000/v_name_generator/releases/latest/download/v_name_generator-installer.ps1 | iex
+irm https://github.com/Vukio-dev/v_name_generator/releases/latest/download/v_name_generator-installer.ps1 | iex
 ```
 
 ### Package Managers
@@ -43,7 +43,7 @@ irm https://github.com/000Volk000/v_name_generator/releases/latest/download/v_na
 #### Homebrew
 
 ```bash
-brew install 000Volk000/v_name_generator/v_name_generator
+brew install Vukio-dev/v_name_generator/v_name_generator
 ```
 
 ### From Source
@@ -57,7 +57,7 @@ cargo install v_name_generator --features="app"
 Or build it from the repository:
 
 ```bash
-git clone https://github.com/000Volk000/v_name_generator.git
+git clone https://github.com/Vukio-dev/v_name_generator.git
 cd v_name_generator
 cargo install --path . --features="app"
 ```
@@ -112,6 +112,6 @@ fn main() {
 
 ## License
 
-Created under the MIT License. See [LICENSE](https://github.com/000Volk000/v_name_generator/blob/main/LICENSE) for more information.
+Created under the MIT License. See [LICENSE](https://github.com/Vukio-dev/v_name_generator/blob/main/LICENSE) for more information.
 
 Created by [Darío Martínez Kostyuk](https://linktree.volkhost.es/) - 2026

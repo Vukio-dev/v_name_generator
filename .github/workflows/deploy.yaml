@@ -8,8 +8,8 @@ on:
 
 env:
   DOCKER_BUILDKIT: 1
-  IMAGE_NAME: ghcr.io/000volk000/v-name-generator
-  CHARTS_REPOSITORY: 000volk000/charts
+  IMAGE_NAME: ghcr.io/vukio-dev/v-name-generator
+  CHARTS_REPOSITORY: Vukio-dev/charts
   CHARTS_DIRECTORY: v-name-generator
 
 jobs:
